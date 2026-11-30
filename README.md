@@ -5,7 +5,7 @@ My app helps smaller game developers decide what game genre to invest in by anal
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
 
 ## Problem
-Small video game development studios face uncertainty when deciding which genre to invest in for their next game. With limited resources and many copeting genres, developers need a way to identify which genres offer the strongerst market opportunities. My app addresses this problem by analyzing Steam games data to compare player demand, customer satisfaction, and pricing across different genres.
+Small video game development studios face uncertainty when deciding which genre to invest in for their next game. With limited resources and many competing genres, developers need a way to identify which genres offer the strongest market opportunities. My app addresses this problem by analyzing Steam games data to compare player demand, customer satisfaction, and pricing across different genres.
 
 ## What it does
 My app Game Investment Analyzer answers three questions:
