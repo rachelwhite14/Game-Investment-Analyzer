@@ -1,4 +1,6 @@
 # Game Investment analyzer
+## Live Web App
+https://game-investment-analyzer-pjiy8kxikkjgxtgaw8jrdq.streamlit.app/
 
 My app helps smaller game developers decide what game genre to invest in by analyzing genre popularity, player satisfaction and market pricing found in the Steam data.
 
