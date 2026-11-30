@@ -78,5 +78,4 @@ st.subheader("Investment Recommendation")
 st.write("Sports is a promising investment opportunity based on its high demand-to-competition score and median selling price of $19.99. However, its lower positive review percentage should also be considered.")
 
 st.subheader("Limitations")
-
-st.write("Estimated ownership does not represent actual sales, and higher selling prices do not necessarily indicate high
+st.write("Higher selling prices do not necessarily indicate higher revenue or profitability.")
